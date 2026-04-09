@@ -1,0 +1,1025 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='nz_water_water_resources' inline='true' name='federated.1c30chx0jxprk11cwo5ps0ijr9tu' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='nz_water_water_resources' name='pdf.0j481sz1o4mwye17z970v1o63b10'>
+            <connection class='pdf' cleaning='no' compat='no' dataRefreshTime='' interpretationMode='257' origfilename='D:/edu_laptop/Ironhack_AI_&amp;_DataScience/Months3-5/week21/Thursday/lab-tableau-manipulating-data-from-multiple-sources/files_for_lab/nz_water_water_resources.pdf' password='' pgFrom='22' pgTo='22' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+      </connection>
+      <aliases enabled='yes' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph />
+    </datasource>
+    <datasource caption='Page   14 Table  2++ (nz_water_water_resources)' inline='true' name='federated.00ybegd0a52ep718myifc0zna03d' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='nz_water_water_resources' name='pdf.1glfdti1vlzcnk155f2wx02n27i9'>
+            <connection class='pdf' cleaning='no' compat='no' dataRefreshTime='' directory='' interpretationMode='256' origfilename='D:/edu_laptop/Ironhack_AI_&amp;_DataScience/Months3-5/week21/Thursday/lab-tableau-manipulating-data-from-multiple-sources/files_for_lab/nz_water_water_resources.pdf' password='' pgFrom='14' pgTo='14' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation name='Pivot' type='pivot'>
+          <columns>
+            <column datatype='date' date-parse-format='yyyy' name='Pivot Field Names' />
+            <column datatype='string' name='Pivot Field Values' />
+          </columns>
+          <tag name='Pivot Field Names'>
+            <value name='[2003]' />
+            <value name='[2004]' />
+            <value name='[2005]' />
+            <value name='[2006]' />
+            <value name='[2007]' />
+            <value name='[2008]' />
+            <value name='[2009]' />
+            <value name='[2010]' />
+            <value name='[1995]' />
+            <value name='[1996]' />
+            <value name='[1997]' />
+            <value name='[1998]' />
+            <value name='[1999]' />
+            <value name='[2000]' />
+            <value name='[2001]' />
+            <value name='[2002]' />
+          </tag>
+          <groups>
+            <group name='Pivot Field Values'>
+              <field name='[Page   14 Table  2+].[F10]' />
+              <field name='[Page   14 Table  2+].[F11]' />
+              <field name='[Page   14 Table  2+].[F12]' />
+              <field name='[Page   14 Table  2+].[F13]' />
+              <field name='[Page   14 Table  2+].[F14]' />
+              <field name='[Page   14 Table  2+].[F15]' />
+              <field name='[Page   14 Table  2+].[F16]' />
+              <field name='[Page   14 Table  2+].[F17]' />
+              <field name='[Page   14 Table  2+].[F2]' />
+              <field name='[Page   14 Table  2+].[F3]' />
+              <field name='[Page   14 Table  2+].[F4]' />
+              <field name='[Page   14 Table  2+].[F5]' />
+              <field name='[Page   14 Table  2+].[F6]' />
+              <field name='[Page   14 Table  2+].[F7]' />
+              <field name='[Page   14 Table  2+].[F8]' />
+              <field name='[Page   14 Table  2+].[F9]' />
+            </group>
+          </groups>
+          <relation type='project'>
+            <columns>
+              <column caption='F1' hidden='true' name='[Page   14 Table  2+].[F1]' />
+              <column caption='Inflow s' hidden='true' name='[Page   14 Table  2+].[Inflow s]' />
+              <column name='[Project].[Inflow s &amp; F1]' project-type='coalesce' />
+            </columns>
+            <bindings>
+              <binding expression='IF NOT ISNULL([Page   14 Table  2+].[F1]) THEN [Page   14 Table  2+].[F1]&#10;ELSEIF NOT ISNULL([Page   14 Table  2+].[Inflow s]) THEN [Page   14 Table  2+].[Inflow s]&#10;ELSE NULL&#10;END' name='[Project].[Inflow s &amp; F1]' />
+            </bindings>
+            <relation all='true' name='Page   14 Table  2+' type='union'>
+              <columns>
+                <column datatype='string' name='F1' />
+                <column datatype='string' name='F2' />
+                <column datatype='string' name='F3' />
+                <column datatype='string' name='F4' />
+                <column datatype='string' name='F5' />
+                <column datatype='string' name='F6' />
+                <column datatype='string' name='F7' />
+                <column datatype='string' name='F8' />
+                <column datatype='string' name='F9' />
+                <column datatype='string' name='F10' />
+                <column datatype='string' name='F11' />
+                <column datatype='string' name='F12' />
+                <column datatype='string' name='F13' />
+                <column datatype='string' name='F14' />
+                <column datatype='string' name='F15' />
+                <column datatype='string' name='F16' />
+                <column datatype='string' name='F17' />
+                <column datatype='string' name='Inflow s' />
+                <column datatype='string' name='Table Name' />
+              </columns>
+              <relation connection='pdf.1glfdti1vlzcnk155f2wx02n27i9' name='Page   14 Table  2' table='[&apos;Page   14 Table  2$&apos;]' type='table'>
+                <columns gridOrigin='A1:Q9:no:A1:Q9:0' header='no' outcome='2'>
+                  <column datatype='string' name='F1' ordinal='0' />
+                  <column datatype='string' name='F2' ordinal='1' />
+                  <column datatype='string' name='F3' ordinal='2' />
+                  <column datatype='string' name='F4' ordinal='3' />
+                  <column datatype='string' name='F5' ordinal='4' />
+                  <column datatype='string' name='F6' ordinal='5' />
+                  <column datatype='string' name='F7' ordinal='6' />
+                  <column datatype='string' name='F8' ordinal='7' />
+                  <column datatype='string' name='F9' ordinal='8' />
+                  <column datatype='string' name='F10' ordinal='9' />
+                  <column datatype='string' name='F11' ordinal='10' />
+                  <column datatype='string' name='F12' ordinal='11' />
+                  <column datatype='string' name='F13' ordinal='12' />
+                  <column datatype='string' name='F14' ordinal='13' />
+                  <column datatype='string' name='F15' ordinal='14' />
+                  <column datatype='string' name='F16' ordinal='15' />
+                  <column datatype='string' name='F17' ordinal='16' />
+                </columns>
+              </relation>
+              <relation connection='pdf.1glfdti1vlzcnk155f2wx02n27i9' name='Page   14 Table  3' table='[&apos;Page   14 Table  3$&apos;]' type='table'>
+                <columns gridOrigin='A1:Q10:no:A1:Q10:0' header='yes' lost='0' outcome='2' processed='80'>
+                  <column datatype='string' name='Inflow s' ordinal='0' />
+                  <column datatype='string' name='F2' ordinal='1' />
+                  <column datatype='string' name='F3' ordinal='2' />
+                  <column datatype='string' name='F4' ordinal='3' />
+                  <column datatype='string' name='F5' ordinal='4' />
+                  <column datatype='string' name='F6' ordinal='5' />
+                  <column datatype='string' name='F7' ordinal='6' />
+                  <column datatype='string' name='F8' ordinal='7' />
+                  <column datatype='string' name='F9' ordinal='8' />
+                  <column datatype='string' name='F10' ordinal='9' />
+                  <column datatype='string' name='F11' ordinal='10' />
+                  <column datatype='string' name='F12' ordinal='11' />
+                  <column datatype='string' name='F13' ordinal='12' />
+                  <column datatype='string' name='F14' ordinal='13' />
+                  <column datatype='string' name='F15' ordinal='14' />
+                  <column datatype='string' name='F16' ordinal='15' />
+                  <column datatype='string' name='F17' ordinal='16' />
+                </columns>
+              </relation>
+            </relation>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Page   14 Table  2+]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Inflow s &amp; F1</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Inflow s &amp; F1]</local-name>
+            <parent-name>[Project]</parent-name>
+            <remote-alias>Inflow s &amp; F1</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <object-id>[Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Table Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Table Name]</local-name>
+            <parent-name>[Page   14 Table  2+]</parent-name>
+            <remote-alias>Table Name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <object-id>[Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pivot Field Names</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Pivot Field Names]</local-name>
+            <parent-name>[Pivot]</parent-name>
+            <remote-alias>Pivot Field Names</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pivot Field Values</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Pivot Field Values]</local-name>
+            <parent-name>[Pivot]</parent-name>
+            <remote-alias>Pivot Field Values</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='source' datatype='string' name='[Inflow s &amp; F1]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;generation&quot;' value='discharge from hydroelectricitygeneration' />
+          <alias key='&quot;hydroelectricity&quot;' value='abstraction for hydroelectricity hydroelectricity' />
+        </aliases>
+      </column>
+      <column caption='year' datatype='date' name='[Pivot Field Names]' role='dimension' type='ordinal' />
+      <column caption='million cubic meters' datatype='integer' datatype-customized='true' name='[Pivot Field Values]' role='dimension' type='ordinal' />
+      <column datatype='string' hidden='true' name='[Table Name]' role='dimension' type='nominal' />
+      <column caption='Page   14 Table  2' datatype='table' name='[__tableau_internal_object_id__].[Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/ASUS/AppData/Local/Temp/TableauTemp/#TableauTemp_1bo029q04pcmqk11yhr141vdcs5q.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='04/09/2026 01:51:31 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Inflow s &amp; F1</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Inflow s &amp; F1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Inflow s &amp; F1</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Project</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Pivot Field Names</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Pivot Field Names]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Pivot Field Names</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Pivot</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>16</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Pivot Field Values</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Pivot Field Values]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Pivot Field Values</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Pivot</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>193</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Page   14 Table  2' id='Page   14 Table  2_2656F4709DE54CB88D6E21BC0B57E5CD'>
+            <properties context=''>
+              <relation name='Pivot' type='pivot'>
+                <columns>
+                  <column datatype='date' date-parse-format='yyyy' name='Pivot Field Names' />
+                  <column datatype='string' name='Pivot Field Values' />
+                </columns>
+                <tag name='Pivot Field Names'>
+                  <value name='[2003]' />
+                  <value name='[2004]' />
+                  <value name='[2005]' />
+                  <value name='[2006]' />
+                  <value name='[2007]' />
+                  <value name='[2008]' />
+                  <value name='[2009]' />
+                  <value name='[2010]' />
+                  <value name='[1995]' />
+                  <value name='[1996]' />
+                  <value name='[1997]' />
+                  <value name='[1998]' />
+                  <value name='[1999]' />
+                  <value name='[2000]' />
+                  <value name='[2001]' />
+                  <value name='[2002]' />
+                </tag>
+                <groups>
+                  <group name='Pivot Field Values'>
+                    <field name='[Page   14 Table  2+].[F10]' />
+                    <field name='[Page   14 Table  2+].[F11]' />
+                    <field name='[Page   14 Table  2+].[F12]' />
+                    <field name='[Page   14 Table  2+].[F13]' />
+                    <field name='[Page   14 Table  2+].[F14]' />
+                    <field name='[Page   14 Table  2+].[F15]' />
+                    <field name='[Page   14 Table  2+].[F16]' />
+                    <field name='[Page   14 Table  2+].[F17]' />
+                    <field name='[Page   14 Table  2+].[F2]' />
+                    <field name='[Page   14 Table  2+].[F3]' />
+                    <field name='[Page   14 Table  2+].[F4]' />
+                    <field name='[Page   14 Table  2+].[F5]' />
+                    <field name='[Page   14 Table  2+].[F6]' />
+                    <field name='[Page   14 Table  2+].[F7]' />
+                    <field name='[Page   14 Table  2+].[F8]' />
+                    <field name='[Page   14 Table  2+].[F9]' />
+                  </group>
+                </groups>
+                <relation type='project'>
+                  <columns>
+                    <column caption='F1' hidden='true' name='[Page   14 Table  2+].[F1]' />
+                    <column caption='Inflow s' hidden='true' name='[Page   14 Table  2+].[Inflow s]' />
+                    <column name='[Project].[Inflow s &amp; F1]' project-type='coalesce' />
+                  </columns>
+                  <bindings>
+                    <binding expression='IF NOT ISNULL([Page   14 Table  2+].[F1]) THEN [Page   14 Table  2+].[F1]&#10;ELSEIF NOT ISNULL([Page   14 Table  2+].[Inflow s]) THEN [Page   14 Table  2+].[Inflow s]&#10;ELSE NULL&#10;END' name='[Project].[Inflow s &amp; F1]' />
+                  </bindings>
+                  <relation all='true' name='Page   14 Table  2+' type='union'>
+                    <columns>
+                      <column datatype='string' name='F1' />
+                      <column datatype='string' name='F2' />
+                      <column datatype='string' name='F3' />
+                      <column datatype='string' name='F4' />
+                      <column datatype='string' name='F5' />
+                      <column datatype='string' name='F6' />
+                      <column datatype='string' name='F7' />
+                      <column datatype='string' name='F8' />
+                      <column datatype='string' name='F9' />
+                      <column datatype='string' name='F10' />
+                      <column datatype='string' name='F11' />
+                      <column datatype='string' name='F12' />
+                      <column datatype='string' name='F13' />
+                      <column datatype='string' name='F14' />
+                      <column datatype='string' name='F15' />
+                      <column datatype='string' name='F16' />
+                      <column datatype='string' name='F17' />
+                      <column datatype='string' name='Inflow s' />
+                      <column datatype='string' name='Table Name' />
+                    </columns>
+                    <relation connection='pdf.1glfdti1vlzcnk155f2wx02n27i9' name='Page   14 Table  2' table='[&apos;Page   14 Table  2$&apos;]' type='table'>
+                      <columns gridOrigin='A1:Q9:no:A1:Q9:0' header='no' outcome='2'>
+                        <column datatype='string' name='F1' ordinal='0' />
+                        <column datatype='string' name='F2' ordinal='1' />
+                        <column datatype='string' name='F3' ordinal='2' />
+                        <column datatype='string' name='F4' ordinal='3' />
+                        <column datatype='string' name='F5' ordinal='4' />
+                        <column datatype='string' name='F6' ordinal='5' />
+                        <column datatype='string' name='F7' ordinal='6' />
+                        <column datatype='string' name='F8' ordinal='7' />
+                        <column datatype='string' name='F9' ordinal='8' />
+                        <column datatype='string' name='F10' ordinal='9' />
+                        <column datatype='string' name='F11' ordinal='10' />
+                        <column datatype='string' name='F12' ordinal='11' />
+                        <column datatype='string' name='F13' ordinal='12' />
+                        <column datatype='string' name='F14' ordinal='13' />
+                        <column datatype='string' name='F15' ordinal='14' />
+                        <column datatype='string' name='F16' ordinal='15' />
+                        <column datatype='string' name='F17' ordinal='16' />
+                      </columns>
+                    </relation>
+                    <relation connection='pdf.1glfdti1vlzcnk155f2wx02n27i9' name='Page   14 Table  3' table='[&apos;Page   14 Table  3$&apos;]' type='table'>
+                      <columns gridOrigin='A1:Q10:no:A1:Q10:0' header='yes' lost='0' outcome='2' processed='80'>
+                        <column datatype='string' name='Inflow s' ordinal='0' />
+                        <column datatype='string' name='F2' ordinal='1' />
+                        <column datatype='string' name='F3' ordinal='2' />
+                        <column datatype='string' name='F4' ordinal='3' />
+                        <column datatype='string' name='F5' ordinal='4' />
+                        <column datatype='string' name='F6' ordinal='5' />
+                        <column datatype='string' name='F7' ordinal='6' />
+                        <column datatype='string' name='F8' ordinal='7' />
+                        <column datatype='string' name='F9' ordinal='8' />
+                        <column datatype='string' name='F10' ordinal='9' />
+                        <column datatype='string' name='F11' ordinal='10' />
+                        <column datatype='string' name='F12' ordinal='11' />
+                        <column datatype='string' name='F13' ordinal='12' />
+                        <column datatype='string' name='F14' ordinal='13' />
+                        <column datatype='string' name='F15' ordinal='14' />
+                        <column datatype='string' name='F16' ordinal='15' />
+                        <column datatype='string' name='F17' ordinal='16' />
+                      </columns>
+                    </relation>
+                  </relation>
+                </relation>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Page   14 Table  2++ (nz_water_water_resources)' name='federated.00ybegd0a52ep718myifc0zna03d' />
+          </datasources>
+          <datasource-dependencies datasource='federated.00ybegd0a52ep718myifc0zna03d'>
+            <column caption='source' datatype='string' name='[Inflow s &amp; F1]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;generation&quot;' value='discharge from hydroelectricitygeneration' />
+                <alias key='&quot;hydroelectricity&quot;' value='abstraction for hydroelectricity hydroelectricity' />
+              </aliases>
+            </column>
+            <column caption='million cubic meters' datatype='integer' datatype-customized='true' name='[Pivot Field Values]' role='dimension' type='ordinal' />
+            <column-instance column='[Inflow s &amp; F1]' derivation='None' name='[none:Inflow s &amp; F1:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Pivot Field Values]' derivation='None' name='[none:Pivot Field Values:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Pivot Field Values]' derivation='Sum' name='[sum:Pivot Field Values:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.00ybegd0a52ep718myifc0zna03d].[none:Inflow s &amp; F1:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Abstraction for&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Change in storage&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Discharge from&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Evapotranspiration&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Groundw ater&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;hydroelectricity&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Ice&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Lakes and reservoirs&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Outflow s&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Precipitation&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Snow&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;Soil moisture&quot;' />
+              <groupfilter function='member' level='[none:Inflow s &amp; F1:nk]' member='&quot;To sea and net abstraction&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.00ybegd0a52ep718myifc0zna03d].[none:Pivot Field Values:ok]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-184698' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-182049' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-170315' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-167244' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-164673' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-160850' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-159743' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-159661' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-159216' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-156329' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-155088' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-154558' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-151867' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-143725' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-143342' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-140308' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-6857' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-6604' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-5627' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-4480' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3986' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3970' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3793' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3462' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3338' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3336' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3158' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3130' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3109' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-3082' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-2617' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-2480' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-2396' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-2200' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-2163' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-2085' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1953' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1810' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1732' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1688' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1676' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1593' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1514' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1304' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1220' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1209' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1184' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-1087' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-909' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-830' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-796' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-763' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-761' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-620' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-610' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-581' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-462' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-440' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-335' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-327' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-289' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-269' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-245' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-199' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='-47' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='41' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='60' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='81' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='91' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='264' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='290' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='398' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='508' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='520' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='643' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='767' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='807' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='820' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='845' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='945' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='950' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1035' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1131' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1214' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1272' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1301' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1316' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1354' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1369' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1438' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1473' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1584' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1709' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1714' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1780' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1838' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1869' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1907' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='1957' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='2124' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='2156' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='2357' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='2750' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='2770' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='2836' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='2890' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='2938' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='3060' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='3536' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='4220' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='5503' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='6100' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='112415' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='115625' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='115980' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='116081' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='117729' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='118374' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='118545' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='119220' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='119478' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='120354' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='120588' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='121257' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='121657' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='122180' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='122628' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='125088' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='140308' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='143342' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='143725' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='151867' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='154558' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='155088' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='156329' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='159216' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='159661' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='159743' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='160850' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='164673' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='167244' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='170315' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='182049' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='184698' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='432572' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='443190' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='450462' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='455871' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='457162' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='469926' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='476907' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='482803' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='490035' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='495729' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='498374' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='529105' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='531872' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='536302' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='546821' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='548553' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='551635' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='555605' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='558532' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='565889' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='568843' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='569103' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='569681' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='571952' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='574722' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='575707' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='587074' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='587655' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='593461' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='599087' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='603264' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='604060' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='611354' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='611692' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='613510' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='614630' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='617852' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='619207' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='645603' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='647479' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='651015' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='652460' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='658931' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='664433' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='678886' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='684986' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='699810' />
+              <groupfilter function='member' level='[none:Pivot Field Values:ok]' member='701394' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.00ybegd0a52ep718myifc0zna03d].[none:Inflow s &amp; F1:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.00ybegd0a52ep718myifc0zna03d].[sum:Pivot Field Values:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.00ybegd0a52ep718myifc0zna03d].[none:Inflow s &amp; F1:nk]</column>
+            <column>[federated.00ybegd0a52ep718myifc0zna03d].[none:Pivot Field Values:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.00ybegd0a52ep718myifc0zna03d].[none:Inflow s &amp; F1:nk]</rows>
+        <cols>[federated.00ybegd0a52ep718myifc0zna03d].[sum:Pivot Field Values:qk]</cols>
+      </table>
+      <simple-id uuid='{368BBA18-CEA4-4531-BC50-E548D5672D01}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.5' source-height='75'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.00ybegd0a52ep718myifc0zna03d].[none:Inflow s &amp; F1:nk]</field>
+            <field>[federated.00ybegd0a52ep718myifc0zna03d].[none:Pivot Field Values:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{321CFF19-4B8F-4350-AFBF-E50E67C474E0}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+      f+YMN1N0hiRtAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
